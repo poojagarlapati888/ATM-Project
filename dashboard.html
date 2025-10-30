@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Page</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome {{data.name}}</h1>
+        <h1>Your Account no is: {{accno}}</h1>
+        <h1>Your Balance is: {{data.balance}}</h1>
+    </div>
+    <div >
+        <form action="/deposit/{{accno}}" method="POST">
+            Enter amount for deposit: <input type="number" name="amount" id="" required>
+            <button type="submit">Deposit</button>
+        </form>
+    </div>
+    <div >
+        <form action="/withdraw/{{accno}}" method="post">
+            Enter amount for withdrawn: <input type="number" name="amount" id="" required>
+            <button type="submit">withdrawn</button>
+        </form>
+    </div>
+</body>
+</html>
